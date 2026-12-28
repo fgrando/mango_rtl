@@ -54,3 +54,9 @@ RTL SDR via TCP in mango router
 ### show temperature
 
     iwpriv ra0 stat | grep CurrentTemperature
+
+
+# Software
+
+    https://github.com/KejPi/AbracaDABra
+    https://www.sdrpp.org/
